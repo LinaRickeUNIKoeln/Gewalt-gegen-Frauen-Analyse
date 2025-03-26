@@ -1,0 +1,178 @@
+Country,Dangerous.Women.Index,Country.Code
+India,0.595,IND
+China,0.7,CHN
+USA,0.823,USA
+Indonesia,0.7,IDN
+Pakistan,0.481,PAK
+Nigeria,0.465,NGA
+Brazil,0.63,BRA
+Bangladesh,0.593,BGD
+Russia,0.752,RUS
+Ethiopia,0.521,ETH
+Mexico,0.551,MEX
+Japan,0.866,JPN
+Egypt,0.645,EGY
+Philippines,0.612,PHL
+Democratic Republic of the Congo,0.384,COD
+Vietnam,0.707,VNM
+Iran,0.557,IRN
+Turkey,0.665,TUR
+Germany,0.871,DEU
+Thailand,0.764,THA
+UK,0.86,GBR
+Tanzania,0.652,TZA
+France,0.864,FRA
+South Africa,0.688,ZAF
+Italy,0.827,ITA
+Kenya,0.511,KEN
+Myanmar,0.451,MMR
+Colombia,0.582,COL
+South Korea,0.848,KOR
+Sudan,0.46,SDN
+Uganda,0.544,UGA
+Spain,0.859,ESP
+Algeria,0.622,DZA
+Iraq,0.424,IRQ
+Argentina,0.768,ARG
+Afghanistan,0.286,AFG
+Yemen,0.287,YEM
+Canada,0.885,CAN
+Poland,0.859,POL
+Morocco,0.637,MAR
+Angola,0.598,AGO
+Ukraine,0.626,UKR
+Uzbekistan,0.674,UZB
+Malaysia,0.738,MYS
+Mozambique,0.58,MOZ
+Ghana,0.651,GHA
+Peru,0.717,PER
+Saudi Arabia,0.737,SAU
+Madagascar,0.505,MDG
+Ivory Coast,0.573,CIV
+Nepal,0.644,NPL
+Cameroon,0.466,CMR
+Venezuela,0.628,VEN
+Niger,0.442,NER
+Australia,0.902,AUS
+Syria,0.407,SYR
+Mali,0.481,MLI
+Burkina Faso,0.481,BFA
+Taiwan,0.818,TWN
+Sri Lanka,0.743,LKA
+Malawi,0.521,MWI
+Zambia,0.556,ZMB
+Kazakhstan,0.729,KAZ
+Chad,0.462,TCD
+Chile,0.736,CHL
+Romania,0.8,ROU
+Somalia,0.417,SOM
+Senegal,0.619,SEN
+Guatemala,0.569,GTM
+Netherlands,0.908,NLD
+Ecuador,0.655,ECU
+Cambodia,0.645,KHM
+Zimbabwe,0.604,ZWE
+Guinea,0.539,GIN
+Benin,0.566,BEN
+Rwanda,0.663,RWA
+Burundi,0.394,BDI
+Bolivia,0.696,BOL
+Tunisia,0.669,TUN
+South Sudan,0.388,SSD
+Haiti,0.431,HTI
+Belgium,0.902,BEL
+Jordan,0.679,JOR
+Dominican Republic,0.666,DOM
+United Arab Emirates,0.868,ARE
+Honduras,0.61,HND
+Czech Republic,0.884,CZE
+Sweden,0.926,SWE
+Tajikistan,0.69,TJK
+Papua New Guinea,0.487,PNG
+Portugal,0.877,PRT
+Azerbaijan,0.667,AZE
+Greece,0.766,GRC
+Hungary,0.835,HUN
+Togo,0.595,TGO
+Israel,0.703,ISR
+Austria,0.911,AUT
+Belarus,0.733,BLR
+Switzerland,0.928,CHE
+Sierra Leone,0.543,SLE
+Laos,0.704,LAO
+Turkmenistan,0.75,TKM
+Hong Kong,0.812,HKG
+Libya,0.61,LBY
+Kyrgyzstan,0.673,KGZ
+Paraguay,0.691,PRY
+Nicaragua,0.717,NIC
+Bulgaria,0.826,BGR
+Serbia,0.835,SRB
+El Salvador,0.566,SLV
+Republic of Congo,0.507,COG
+Denmark,0.932,DNK
+Singapore,0.887,SGP
+Lebanon,0.595,LBN
+Finland,0.924,FIN
+Liberia,0.5,LBR
+Norway,0.92,NOR
+Slovakia,0.856,SVK
+Palestine,0.483,PSE
+Central African Republic,0.378,CAF
+Oman,0.715,OMN
+Ireland,0.892,IRL
+New Zealand,0.904,NZL
+Mauritania,0.506,MRT
+Costa Rica,0.743,CRI
+Kuwait,0.742,KWT
+Panama,0.757,PAN
+Croatia,0.862,HRV
+Georgia,0.812,GEO
+Mongolia,0.794,MNG
+Uruguay,0.748,URY
+Puerto Rico,0.692,PRI
+Bosnia and Herzegovina,0.754,BIH
+Qatar,0.703,QAT
+Moldova,0.758,MDA
+Namibia,0.61,NAM
+Armenia,0.772,ARM
+Lithuania,0.886,LTU
+Jamaica,0.71,JAM
+Albania,0.796,ALB
+Gambia,0.575,GMB
+Gabon,0.593,GAB
+Botswana,0.659,BWA
+Lesotho,0.605,LSO
+Guinea-Bissau,0.483,GNB
+Slovenia,0.824,SVN
+Equatorial Guinea,0.619,GNQ
+Latvia,0.872,LVA
+North Macedonia,0.798,MKD
+Bahrain,0.752,BHR
+Trinidad,0.721,TTO
+Tobago,0.721,TGO
+Timor-Leste,0.664,TLS
+Estonia,0.892,EST
+Cyprus,0.739,CYP
+Mauritius,0.678,MUS
+Swaziland,0.415,SWZ
+Djibouti,0.504,DJI
+Fiji,0.738,FJI
+Comoros,0.519,COM
+Guyana,0.769,GUY
+Solomon Islands,0.664,SLB
+Bhutan,0.7,BTN
+Luxembourg,0.924,LUX
+Montenegro,0.808,MNE
+Suriname,0.694,SUR
+Malta,0.846,MLT
+Maldives,0.72,MDV
+Cape Verde,0.738,CPV
+Belize,0.657,BLZ
+Iceland,0.924,ISL
+Vanuatu,0.644,VUT
+Barbados,0.779,BRB
+Sao Tome and Principe,0.648,STP
+Samoa,0.711,WSM
+Seychelles,0.799,SYC
+Tonga,0.697,TON

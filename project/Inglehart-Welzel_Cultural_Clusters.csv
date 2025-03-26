@@ -1,0 +1,137 @@
+Country,Country.Code,Cluster
+Argentina,ARG,Latin America
+Bolivia,BOL,Latin America
+Brazil,BRA,Latin America
+Chile,CHL,Latin America
+Colombia,COL,Latin America
+Costa Rica,CRI,Latin America
+Dominican Republic,DOM,Latin America
+Ecuador,ECU,Latin America
+El Salvador,SLV,Latin America
+Guatemala,GTM,Latin America
+Honduras,HND,Latin America
+Mexico,MEX,Latin America
+Nicaragua,NIC,Latin America
+Panama,PAN,Latin America
+Paraguay,PRY,Latin America
+Peru,PER,Latin America
+Uruguay,URY,Latin America
+Venezuela,VEN,Latin America
+Australia,AUS,English Speaking
+Canada,CAN,English Speaking
+Ireland,IRL,English Speaking
+New Zealand,NZL,English Speaking
+United Kingdom,GBR,English Speaking
+United States,USA,English Speaking
+Austria,AUT,Catholic Europe
+Belgium,BEL,Catholic Europe
+France,FRA,Catholic Europe
+Italy,ITA,Catholic Europe
+Luxembourg,LUX,Catholic Europe
+Malta,MLT,Catholic Europe
+Portugal,PRT,Catholic Europe
+Spain,ESP,Catholic Europe
+Denmark,DNK,Protestant Europe
+Finland,FIN,Protestant Europe
+Germany,DEU,Protestant Europe
+Iceland,ISL,Protestant Europe
+Netherlands,NLD,Protestant Europe
+Norway,NOR,Protestant Europe
+Sweden,SWE,Protestant Europe
+Switzerland,CHE,Protestant Europe
+Albania,ALB,Orthodox
+Armenia,ARM,Orthodox
+Belarus,BLR,Orthodox
+Bulgaria,BGR,Orthodox
+Georgia,GEO,Orthodox
+Greece,GRC,Orthodox
+Moldova,MDA,Orthodox
+Montenegro,MNE,Orthodox
+North Macedonia,MKD,Orthodox
+Romania,ROU,Orthodox
+Russia,RUS,Orthodox
+Serbia,SRB,Orthodox
+Ukraine,UKR,Orthodox
+Estonia,EST,Baltic
+Latvia,LVA,Baltic
+Lithuania,LTU,Baltic
+China,CHN,Confucian
+Hong Kong,HKG,Confucian
+Japan,JPN,Confucian
+South Korea,KOR,Confucian
+Taiwan,TWN,Confucian
+Vietnam,VNM,Confucian
+Singapore,SGP,Confucian
+Afghanistan,AFG,South Asia
+Bangladesh,BGD,South Asia
+Bhutan,BTN,South Asia
+India,IND,South Asia
+Indonesia,IDN,South Asia
+Malaysia,MYS,South Asia
+Maldives,MDV,South Asia
+Myanmar,MMR,South Asia
+Nepal,NPL,South Asia
+Pakistan,PAK,South Asia
+Philippines,PHL,South Asia
+Sri Lanka,LKA,South Asia
+Thailand,THA,South Asia
+Algeria,DZA,African-Islamic
+Bahrain,BHR,African-Islamic
+Egypt,EGY,African-Islamic
+Iran,IRN,African-Islamic
+Iraq,IRQ,African-Islamic
+Jordan,JOR,African-Islamic
+Kuwait,KWT,African-Islamic
+Lebanon,LBN,African-Islamic
+Libya,LBY,African-Islamic
+Morocco,MAR,African-Islamic
+Oman,OMN,African-Islamic
+Qatar,QAT,African-Islamic
+Saudi Arabia,SAU,African-Islamic
+Sudan,SDN,African-Islamic
+Syria,SYR,African-Islamic
+Tunisia,TUN,African-Islamic
+Turkey,TUR,African-Islamic
+United Arab Emirates,ARE,African-Islamic
+Yemen,YEM,African-Islamic
+Angola,AGO,Sub-Saharan Africa
+Benin,BEN,Sub-Saharan Africa
+Botswana,BWA,Sub-Saharan Africa
+Burkina Faso,BFA,Sub-Saharan Africa
+Burundi,BDI,Sub-Saharan Africa
+Cameroon,CMR,Sub-Saharan Africa
+Central African Republic,CAF,Sub-Saharan Africa
+Chad,TCD,Sub-Saharan Africa
+Congo,COG,Sub-Saharan Africa
+Djibouti,DJI,Sub-Saharan Africa
+Eritrea,ERI,Sub-Saharan Africa
+Eswatini,SWZ,Sub-Saharan Africa
+Ethiopia,ETH,Sub-Saharan Africa
+Gabon,GAB,Sub-Saharan Africa
+Gambia,GMB,Sub-Saharan Africa
+Ghana,GHA,Sub-Saharan Africa
+Guinea,GIN,Sub-Saharan Africa
+Guinea-Bissau,GNB,Sub-Saharan Africa
+Ivory Coast,CIV,Sub-Saharan Africa
+Kenya,KEN,Sub-Saharan Africa
+Lesotho,LSO,Sub-Saharan Africa
+Liberia,LBR,Sub-Saharan Africa
+Madagascar,MDG,Sub-Saharan Africa
+Malawi,MWI,Sub-Saharan Africa
+Mali,MLI,Sub-Saharan Africa
+Mauritania,MRT,Sub-Saharan Africa
+Mozambique,MOZ,Sub-Saharan Africa
+Namibia,NAM,Sub-Saharan Africa
+Niger,NER,Sub-Saharan Africa
+Nigeria,NGA,Sub-Saharan Africa
+Rwanda,RWA,Sub-Saharan Africa
+Senegal,SEN,Sub-Saharan Africa
+Sierra Leone,SLE,Sub-Saharan Africa
+Somalia,SOM,Sub-Saharan Africa
+South Africa,ZAF,Sub-Saharan Africa
+South Sudan,SSD,Sub-Saharan Africa
+Tanzania,TZA,Sub-Saharan Africa
+Togo,TGO,Sub-Saharan Africa
+Uganda,UGA,Sub-Saharan Africa
+Zambia,ZMB,Sub-Saharan Africa
+Zimbabwe,ZWE,Sub-Saharan Africa

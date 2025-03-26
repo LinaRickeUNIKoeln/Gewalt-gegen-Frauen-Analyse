@@ -1,0 +1,147 @@
+Country,Gender.Pay.Gap,Country.Code
+Iceland,0.935,ISL
+Finland,0.875,FIN
+Norway,0.875,NOR
+New Zealand,0.835,NZL
+Sweden,0.816,SWE
+Nicaragua,0.811,NIC
+Germany,0.810,DEU
+Namibia,0.805,NAM
+Ireland,0.802,IRL
+Spain,0.797,ESP
+Lithuania,0.793,LTU
+Belgium,0.793,BEL
+Moldova,0.791,MDA
+United Kingdom,0.789,GBR
+Denmark,0.789,DNK
+Ecuador,0.788,ECU
+Portugal,0.787,PRT
+South Africa,0.785,ZAF
+Costa Rica,0.785,CRI
+Switzerland,0.785,CHE
+Chile,0.781,CHL
+France,0.781,FRA
+Albania,0.780,ALB
+Australia,0.780,AUS
+Philippines,0.779,PHL
+Serbia,0.779,SRB
+Mozambique,0.776,MOZ
+Netherlands,0.775,NLD
+Estonia,0.774,EST
+Latvia,0.773,LVA
+Barbados,0.773,BRB
+Argentina,0.772,ARG
+Mexico,0.768,MEX
+Slovenia,0.766,SVN
+Guyana,0.765,GUY
+Canada,0.761,CAN
+Jamaica,0.758,JAM
+Burundi,0.757,BDI
+Rwanda,0.757,RWA
+Peru,0.755,PER
+Cape Verde,0.755,CPV
+Liberia,0.754,LBR
+United States of America,0.747,USA
+Bolivia,0.746,BOL
+Colombia,0.745,COL
+Luxembourg,0.744,LUX
+Eswatini,0.744,SWZ
+Singapore,0.744,SGP
+Austria,0.743,AUT
+Panama,0.742,PAN
+Poland,0.740,POL
+Zimbabwe,0.740,ZWE
+Suriname,0.739,SUR
+United Republic of Tanzania,0.734,TZA
+Belarus,0.733,BLR
+Slovakia,0.731,SVK
+Botswana,0.730,BWA
+Republic of North Macedonia,0.727,MKD
+Honduras,0.726,HND
+Bulgaria,0.723,BGR
+Croatia,0.723,HRV
+Malta,0.723,MLT
+Ukraine,0.722,UKR
+Armenia,0.721,ARM
+Thailand,0.720,THA
+Madagascar,0.720,MDG
+Montenegro,0.718,MNE
+Romania,0.717,ROU
+Georgia,0.716,GEO
+Brazil,0.716,BRA
+Uruguay,0.715,URY
+Viet Nam,0.715,VNM
+Greece,0.714,GRC
+United Arab Emirates,0.713,ARE
+Kenya,0.712,KEN
+Kazakhstan,0.710,KAZ
+Togo,0.710,TGO
+Bosnia and Herzegovina,0.710,BIH
+Ethiopia,0.709,ETH
+Sierra Leone,0.708,SLE
+Paraguay,0.707,PRY
+Dominican Republic,0.706,DOM
+Uganda,0.706,UGA
+Cyprus,0.705,CYP
+Mongolia,0.705,MNG
+Timor-Leste,0.704,TLS
+Italy,0.703,ITA
+Ghana,0.701,GHA
+Lao PDR,0.700,LAO
+Kyrgyz Republic,0.700,KGZ
+Israel,0.699,ISR
+Zambia,0.697,ZMB
+Guatemala,0.697,GTM
+Republic of Korea,0.696,KOR
+Belize,0.696,BLZ
+El Salvador,0.695,SLV
+Cameroon,0.693,CMR
+Lesotho,0.691,LSO
+Bangladesh,0.689,BGD
+Indonesia,0.686,IDN
+Hungary,0.686,HUN
+Cambodia,0.685,KHM
+Azerbaijan,0.685,AZE
+Czechia,0.684,CZE
+Brunei Darussalam,0.684,BRN
+China,0.684,CHN
+Mauritius,0.683,MUS
+Uzbekistan,0.681,UZB
+Senegal,0.679,SEN
+Gambia,0.679,GMB
+Vanuatu,0.673,VUT
+Tajikistan,0.673,TJK
+Angola,0.668,AGO
+Malaysia,0.668,MYS
+Tunisia,0.668,TUN
+Bahrain,0.666,BHR
+Nepal,0.664,NPL
+Japan,0.663,JPN
+Comoros,0.663,COM
+Burkina Faso,0.661,BFA
+Côte d'Ivoire,0.655,CIV
+Sri Lanka,0.653,LKA
+Jordan,0.652,JOR
+Bhutan,0.651,BTN
+Nigeria,0.650,NGA
+Saudi Arabia,0.647,SAU
+Türkiye,0.645,TUR
+Fiji,0.642,FJI
+India,0.641,IND
+Qatar,0.640,QAT
+Kuwait,0.636,KWT
+Maldives,0.633,MDV
+Lebanon,0.632,LBN
+Benin,0.629,BEN
+Egypt,0.629,EGY
+Oman,0.628,OMN
+Morocco,0.628,MAR
+Niger,0.628,NER
+Algeria,0.612,DZA
+Democratic Republic of the Congo,0.609,COD
+Mali,0.604,MLI
+Guinea,0.601,GIN
+Iran,0.579,IRN
+Chad,0.576,TCD
+Pakistan,0.570,PAK
+Sudan,0.568,SDN

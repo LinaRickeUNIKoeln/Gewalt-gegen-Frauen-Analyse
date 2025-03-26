@@ -1,0 +1,166 @@
+Country,Alcohol Consumption per Capita (per Liter),Prevalence of Alcohol Dependency (in percent),Allowed Age,Illegality,Country.Code
+Zimbabwe,62.8,2.2,18,No,ZWE
+Tunisia,36.6,0.2,18,No,TUN
+Eswatini,34.4,2.5,18,No,SWZ
+Maldives,33.7,0.9,,Yes,MDV
+Afghanistan,33.5,0.2,,Yes,AFG
+Namibia,32.4,2.2,18,No,NAM
+South Africa,29.9,2.4,18,No,ZAF
+Algeria,29.1,0.7,18,No,DZA
+Turkey,28.5,1.6,18,No,TUR
+Iran,28.4,0.6,,Yes,IRN
+Lesotho,28.2,1.8,21,No,LSO
+Georgia,27.9,2.1,16,No,GEO
+Nauru,27.3,3,21,No,NRU
+Libya,26.4,0.2,,Yes,LBY
+Botswana,26.2,2.5,18,No,BWA
+Pakistan,26,0.2,,Yes,PAK
+Uganda,26,2.5,18,No,UGA
+Laos,25.9,2.8,,No,LAO
+Tanzania,25.8,2.4,18,No,TZA
+Rwanda,25.6,2.5,18,No,RWA
+Nigeria,25.5,0.1,18,No,NGA
+Lebanon,25,3.7,18,No,LBN
+Jordan,24.6,0.2,18,No,JOR
+Morocco,24.5,0.2,18,No,MAR
+Kyrgyzstan,24,3.3,18,No,KGZ
+Burundi,23.7,2.4,16,No,BDI
+Moldova,22.8,3.3,18,No,MDA
+Vietnam,22.8,2.9,18,No,VNM
+Cameroon,22.6,2.5,21,No,CMR
+Comoros,22.3,0.7,18,No,COM
+Burkina Faso,22.2,0.7,,No,BFA
+Bahrain,22.1,0.3,21,No,BHR
+Sudan,22,0.2,,Yes,SDN
+Mongolia,21.9,2.8,18,No,MNG
+Seychelles,21.8,2.5,18,No,SYC
+Cambodia,21.7,2.7,21,No,KHM
+Ivory Coast,21.7,,18,No,CIV
+Armenia,21.3,3.2,18,No,ARM
+United Arab Emirates,20.5,0.3,21,No,ARE
+Thailand,20.3,1.8,20,No,THA
+Paraguay,20.1,2.9,20,No,PRY
+Russia,20.1,9.3,18,No,RUS
+São Tomé and Príncipe,20.1,2.2,18,No,STP
+Philippines,19.9,2.9,18,No,PHL
+Saint Lucia,19.8,2.8,16,No,LCA
+Brazil,19.3,1.4,18,No,BRA
+Bulgaria,19.2,2.3,18,No,BGR
+Kazakhstan,19.2,3.3,21,No,KAZ
+Czech Republic,19.1,2.8,18,No,CZE
+Barbados,19,2.7,16,No,BRB
+Lithuania,18.9,4.9,18,No,LTU
+Romania,18.8,1.3,18,No,ROU
+Grenada,18.7,2.8,18,No,GRD
+Liberia,18.7,1.8,18,No,LBR
+Serbia,18.5,3.4,18,No,SRB
+Sierra Leone,18.3,0.7,18,No,SLE
+Dominica,18,2.8,16,No,DMA
+Portugal,17.8,3,18,No,PRT
+Turkmenistan,17.8,3.3,18,No,TKM
+Saint Vincent and the Grenadines,17.7,2.8,18,No,VCT
+Slovenia,17.7,6.2,18,No,SVN
+Zambia,17.7,1.9,18,No,ZMB
+Myanmar,17.6,0.7,18,No,MMR
+Gabon,17.2,2.4,18,No,GAB
+Latvia,17.2,10.4,18,No,LVA
+Hungary,17.1,9.4,18,No,HUN
+Poland,17.1,2.2,18,No,POL
+Saint Kitts and Nevis,17.1,2.8,18,No,KNA
+Fiji,16.9,3,18,No,FJI
+Germany,16.9,3.5,16,No,DEU
+France,16.7,3.3,18,No,FRA
+Slovakia,16.6,5.5,18,No,SVK
+Guinea-Bissau,16.5,0.7,,No,GNB
+Haiti,16.5,2.8,16,No,HTI
+Panama,16.5,2.8,18,No,PAN
+Belize,16.3,3.1,18,No,BLZ
+Federated States of Micronesia,16.1,2.8,21,No,FSM
+Guyana,16.1,2.9,18,No,GUY
+Dominican Republic,16,2.8,18,No,DOM
+Ireland,16,3.8,18,No,IRL
+South Korea,16,5.5,19,No,KOR
+Belgium,15.9,4.3,16,No,BEL
+Estonia,15.9,5.5,18,No,EST
+Greece,15.9,2.7,18,No,GRC
+Nicaragua,15.9,2.8,18,No,NIC
+Tajikistan,15.8,0.4,18,No,TJK
+Uruguay,15.7,2.7,18,No,URY
+Cyprus,15.6,3.1,18,No,CYP
+Equatorial Guinea,15.5,2.4,18,No,GNQ
+Malawi,15.5,1.2,18,No,MWI
+Syria,15.5,0.2,18,No,SYR
+Mexico,15.3,1.3,18,No,MEX
+Belarus,15.2,11,18,No,BLR
+Colombia,15.2,3.2,18,No,COL
+Andorra,15.1,3.4,,No,AND
+Republic of Macedonia,15.1,3.4,18,No,MKD
+Republic of the Congo,15.1,0.7,18,No,COG
+Croatia,15,3.4,18,No,HRV
+Austria,14.9,5.8,16,No,AUT
+Sri Lanka,14.9,2.6,21,No,LKA
+Venezuela,14.9,2.8,18,No,VEN
+Finland,14.8,4.5,18,No,FIN
+Montenegro,14.8,3.4,18,No,MNE
+Albania,14.6,3.4,18,No,ALB
+Argentina,14.6,2.9,18,No,ARG
+India,14.6,3.8,21,No,IND
+Spain,14.6,0.7,18,No,ESP
+Egypt,14.3,0.6,21,No,EGY
+New Zealand,14.3,1.3,18,No,NZL
+Antigua and Barbuda,14.2,2.7,,No,ATG
+Switzerland,14.2,4.3,16,No,CHE
+Trinidad and Tobago,14.2,2.8,18,No,TTO
+Japan,14.1,1.1,20,No,JPN
+Kenya,14.1,1.4,18,No,KEN
+Luxembourg,14.1,2.9,16,No,LUX
+The Gambia,14.1,0.7,18,No,GMB
+Denmark,13.9,3.9,16,No,DNK
+Canada,13.8,4.1,19,No,CAN
+Ukraine,13.8,2.2,18,No,UKR
+Chile,13.7,2.5,18,No,CHL
+United States of America,13.7,7.7,21,No,USA
+Honduras,13.5,2.9,18,No,HND
+Angola,13.4,2.1,18,No,AGO
+Australia,13.4,1.5,18,No,AUS
+Bosnia and Herzegovina,13.4,3.4,18,No,BIH
+Cuba,13.2,2.7,16,No,CUB
+Costa Rica,13,3,18,No,CRI
+People's Republic of China,12.9,2.3,18,No,CHN
+El Salvador,12.8,2.7,18,No,SLV
+Iceland,12.8,1.9,20,No,ISL
+Malta,12.8,1.6,17,No,MLT
+Uzbekistan,12.8,3.3,20,No,UZB
+Ethiopia,12.6,0.8,18,No,ETH
+Sweden,12.5,,18,No,SWE
+Iraq,12.4,0.2,21,No,IRQ
+Suriname,12.1,2.8,16,No,SUR
+Italy,12,0.6,18,No,ITA
+Netherlands,12,0.6,18,No,NLD
+Togo,12,3.3,,No,TGO
+Jamaica,11.9,1.5,18,No,JAM
+Peru,11.8,4.9,18,No,PER
+Benin,11.6,2.2,20,No,BEN
+Mauritius,11.5,1.9,18,No,MUS
+Mozambique,11.5,1.8,18,No,MOZ
+Bolivia,11.3,0.7,18,No,BOL
+Solomon Islands,11.1,3.5,16,No,SLB
+Ghana,11.1,1.7,18,No,GHA
+The Bahamas,11,2.8,18,No,BHS
+North Korea,10.8,0.2,,Yes,PRK
+East Timor,10.7,0.3,18,No,TLS
+Ecuador,10.6,3.2,18,No,ECU
+Norway,10.5,2.8,18,No,NOR
+Yemen,10.5,0.4,21,No,YEM
+Madagascar,10.5,0.4,18,No,MDG
+Oman,10.5,0.7,21,No,OMN
+Guatemala,10.4,0.7,18,No,GTM
+Central African Republic,10.3,0.2,18,No,CAF
+Vanuatu,10.3,0.3,18,No,VUT
+Sao Tome and Principe,10.2,0.4,,No,STP
+Botswana,10.1,0.8,18,No,BWA
+Anguilla,10.1,0.7,,No,AIA
+Lesotho,10,1.9,18,No,LSO
+Seychelles,9.9,1.3,18,No,SYC
+Burundi,9.8,0.8,18,No,BDI
+Somalia,9.7,0.4,18,No,SOM
